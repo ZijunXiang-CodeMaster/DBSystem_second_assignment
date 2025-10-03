@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #6c63ff, #a74ac7);
+      color: #fff;
+    }
+
+    /* 顶部导航栏 */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+    /* 页面整体布局：保证 footer 在底部 */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 主体内容占满空间，把 footer 顶到底 */
+section {
+  flex: 1;
+}
+
+/* Footer 样式 */
+footer {
+  background: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  padding: 15px;
+}
+
+footer a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ffb347;
+}
+
+/* 当前页面高亮 */
+footer a.active {
+  font-weight: bold;
+  color: #ff6f61;
+}
+footer {
+  background: rgba(0, 0, 0, 0.5);
+  text-align: center;
+  padding: 20px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+    .logo {
+      font-size: 29px;
+      font-weight: bold;
+      color: #ff6f61;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      margin: 0;
+      padding: 0;
+    }
+    
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffb347;
+    }
+
+    .btn-contact {
+      background: #ff6f61;
+      padding: 10px 20px;
+      border-radius: 25px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* 主体部分 */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: #fff;
+      color: #333;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .download-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 24px;
+      background: #ff6f61;
+      color: #fff;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .download-btn:hover {
+      background: #ff8566;
+    }
+    
+  </style>
+</head>
+<footer>
+  <a href="terms.html">Terms and Conditions</a> | 
+  <a href="privacy.html">Privacy Policy</a> | 
+  <a href="cookie.html">Cookie Policy</a>
+</footer>
+<body>
+
+  <!-- 顶部导航 -->
+  <header>
+    <div class="logo">Zijun’s Personal Site</div>
+    <nav>
+      <ul>
+        <li><a href="personal.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <!-- <li><a href="products.html">Products</a></li> -->
+        <!-- <li><a href="contact.html">Contact</a></li> -->
+        <li><a href="signin.html">Sign In</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+
+      </ul>
+    </nav>
+    <a href="contact.html" class="btn-contact">Contact Me</a>
+  </header>
+
+  <!-- 主页展示区 -->
+  <section class="hero">
+    <img src="profile.jpg" alt="Profile Picture">
+    <h1>Hello, I'm Zijun Xiang</h1>
+    <p>Software engineer | Developer | Creative Thinker</p>
+
+    <div class="badges">
+      <div class="badge">👨‍💻 Computer Science</div>
+      <div class="badge">😘 apply for meet with me</div>
+      <div class="badge">🤝 Work with me</div>
+      <div class="badge">👋 Hi there!</div>
+    </div>
+
+    <a href="#" class="download-btn">⬇ Download CV</a>
+  </section>
+
+</body>
+</html>
